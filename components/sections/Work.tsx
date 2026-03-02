@@ -1,0 +1,170 @@
+import { SectionLabel } from "@/components/ui/SectionLabel";
+
+const FEATURED = {
+  index: "01",
+  category: "Fashion",
+  title: "The Style Reset",
+  description:
+    "A seasonal collection launch with 12 carefully matched fashion micro-influencers. We focused entirely on community fit over follower size — the result was content that felt editorial, not transactional.",
+  metrics: [
+    { value: "+145%", label: "Engagement Lift" },
+    { value: "1.8M",  label: "Impressions in 72h" },
+    { value: "12",    label: "Creators Paired" },
+  ],
+} as const;
+
+const CASES = [
+  {
+    index: "02",
+    category: "Technology",
+    title: "The Beta Launch",
+    description:
+      "Creator-led unboxing and review series across YouTube and Instagram, positioning a hardware product as a must-have for the next-gen consumer.",
+    metric: { value: "2.4M", label: "Organic Impressions" },
+  },
+  {
+    index: "03",
+    category: "Wellness",
+    title: "The Vitality Project",
+    description:
+      "Eight creators documented authentic long-form wellness journeys over six weeks. Genuine storytelling drove conversion that no ad spend could replicate.",
+    metric: { value: "48h", label: "Complete Sellout" },
+  },
+] as const;
+
+export function Work() {
+  return (
+    <section id="work" className="relative overflow-hidden bg-navy py-28 lg:py-36">
+
+      {/* Watermark */}
+      <span
+        aria-hidden
+        className="pointer-events-none absolute -right-4 top-1/2 -translate-y-1/2 select-none font-serif text-[20rem] font-black leading-none text-cream/[0.025]"
+      >
+        04
+      </span>
+
+      <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
+
+        {/* Section header */}
+        <div className="mb-16 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between lg:mb-20">
+          <div>
+            <SectionLabel index="04" label="Our Work" className="mb-6" />
+            <h2 className="font-serif text-[clamp(2.4rem,4.2vw,3.8rem)] font-bold leading-[1.05] tracking-tight text-cream">
+              Campaigns That<br />
+              <em className="text-gold">Moved</em> Culture.
+            </h2>
+          </div>
+          <p className="max-w-[36ch] text-sm leading-relaxed text-cream/50 sm:text-right lg:pb-2">
+            These aren't just campaigns. They are cultural moments engineered
+            with precision and executed at scale.
+          </p>
+        </div>
+
+        {/* ── Featured case study ──────────────────────────────────────── */}
+        <div className="group mb-4 border border-cream/10 p-8 transition-colors duration-300 hover:border-gold/30 lg:p-12">
+          <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:gap-16">
+
+            {/* Left — content */}
+            <div className="flex flex-col gap-6">
+              <div className="flex items-center gap-3">
+                <span className="font-serif text-xs italic text-gold/50">
+                  {FEATURED.index}
+                </span>
+                <div className="h-px w-8 bg-cream/20" />
+                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+                  {FEATURED.category}
+                </span>
+                <span className="ml-auto rounded-sm bg-gold/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-widest text-gold">
+                  Featured
+                </span>
+              </div>
+
+              <h3 className="font-serif text-3xl font-bold text-cream lg:text-4xl">
+                {FEATURED.title}
+              </h3>
+
+              <p className="max-w-[52ch] leading-relaxed text-cream/60">
+                {FEATURED.description}
+              </p>
+
+              <a
+                href="#contact"
+                className="group/link inline-flex w-fit items-center gap-2 text-sm font-semibold tracking-wide text-gold transition-colors hover:text-gold-light"
+              >
+                Discuss a similar campaign
+                <span className="transition-transform duration-200 group-hover/link:translate-x-1">→</span>
+              </a>
+            </div>
+
+            {/* Right — metrics */}
+            <div className="flex flex-row gap-8 lg:flex-col lg:gap-0 lg:divide-y lg:divide-cream/10">
+              {FEATURED.metrics.map(({ value, label }) => (
+                <div key={label} className="flex flex-col gap-1 lg:py-6 lg:first:pt-0 lg:last:pb-0">
+                  <span className="font-serif text-3xl font-bold text-gold lg:text-4xl">
+                    {value}
+                  </span>
+                  <span className="text-[10px] uppercase tracking-[0.18em] text-cream/40">
+                    {label}
+                  </span>
+                </div>
+              ))}
+            </div>
+
+          </div>
+        </div>
+
+        {/* ── Two supporting cases ─────────────────────────────────────── */}
+        <div className="grid gap-4 sm:grid-cols-2">
+          {CASES.map(({ index, category, title, description, metric }) => (
+            <div
+              key={index}
+              className="group flex flex-col gap-5 border border-cream/10 p-8 transition-colors duration-300 hover:border-gold/30"
+            >
+              <div className="flex items-center gap-3">
+                <span className="font-serif text-xs italic text-gold/50">{index}</span>
+                <div className="h-px w-6 bg-cream/20" />
+                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+                  {category}
+                </span>
+              </div>
+
+              <h3 className="font-serif text-2xl font-bold text-cream">{title}</h3>
+
+              <p className="flex-1 text-sm leading-relaxed text-cream/55">{description}</p>
+
+              <div className="flex items-end justify-between border-t border-cream/10 pt-5">
+                <div>
+                  <span className="block font-serif text-2xl font-bold text-gold">
+                    {metric.value}
+                  </span>
+                  <span className="text-[10px] uppercase tracking-[0.18em] text-cream/40">
+                    {metric.label}
+                  </span>
+                </div>
+                <a
+                  href="#contact"
+                  className="text-xs font-semibold uppercase tracking-[0.15em] text-cream/40 transition-colors hover:text-gold"
+                >
+                  Get results like this →
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Bottom — view all nudge */}
+        <div className="mt-12 flex justify-center">
+          <div className="flex items-center gap-4">
+            <div className="h-px w-16 bg-cream/10" />
+            <span className="font-serif text-sm italic text-cream/30">
+              More work available on request
+            </span>
+            <div className="h-px w-16 bg-cream/10" />
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}

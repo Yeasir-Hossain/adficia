@@ -1,10 +1,9 @@
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-const TO = process.env.CONTACT_EMAIL ?? "yeasir06@gmail.com";
-
 export async function POST(request: Request) {
+  const resend = new Resend(process.env.RESEND_API_KEY);
+  const TO = process.env.CONTACT_EMAIL ?? "yeasir06@gmail.com";
   try {
     const body = await request.json();
     const { name, company, email, campaignType, budget, message } = body as {

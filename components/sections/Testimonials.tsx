@@ -2,26 +2,26 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 
 const FEATURED = {
   quote:
-    "Adficia didn't just find us influencers — they found us the right ones. The campaign felt authentic in a way our previous agency's work never did. We saw engagement rates we hadn't touched in three years.",
-  author: "Sarah Chen",
-  title: "Chief Marketing Officer",
-  company: "Luminary Skincare",
+    "Adficia didn't pitch us a roster. They presented a strategy. Every creator they recommended was someone who already lived our brand — we just hadn't found them yet. Our campaign quarter was the strongest in company history, and I attribute a significant part of that to how precisely they matched us.",
+  author: "Oliver Hawkins",
+  title: "Founder & CEO",
+  company: "Meridian Home",
 } as const;
 
 const TESTIMONIALS = [
   {
     quote:
-      "From brief to live in four days. The level of execution and communication was unlike anything we'd experienced in the influencer space. They treated our launch like it was their own.",
-    author: "James Whitfield",
-    title: "Founder",
-    company: "Kova Tech",
+      "Three agencies in three years. Adficia in three months. The difference isn't what they do — it's how they think. They came into our brief with a point of view, not just a media plan.",
+    author: "Natasha Reeve",
+    title: "Marketing Director",
+    company: "Solace Studio",
   },
   {
     quote:
-      "The post-campaign analytics alone were worth it. Adficia helped us understand our audience in a completely new way — we've restructured our entire content strategy around those insights.",
-    author: "Priya Mehta",
-    title: "Head of Brand",
-    company: "Verdant Wellness",
+      "Their post-campaign analysis told us more about our core audience than five years of our own research. We've completely rebuilt our content approach around what Adficia uncovered. They're not just an agency — they're an intelligence layer.",
+    author: "Marcus Tang",
+    title: "VP Brand",
+    company: "Celaris Health",
   },
 ] as const;
 
@@ -44,12 +44,12 @@ export function Testimonials() {
           <SectionLabel index="05" label="Client Voices" className="mb-6" />
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <h2 className="font-serif text-[clamp(2.4rem,4.2vw,3.8rem)] font-bold leading-[1.05] tracking-tight text-navy">
-              Heard From the<br />
-              <em className="text-gold">Brands We've</em><br />
-              Partnered With.
+              Words From the<br />
+              <em className="text-gold">Brands Who</em><br />
+              Chose Precision.
             </h2>
             <p className="max-w-[34ch] text-sm leading-relaxed text-muted sm:text-right lg:pb-2">
-              Real words from real clients. No curation, no spin.
+              Unedited. Unsolicited. From people who had every reason to be critical.
             </p>
           </div>
         </div>
@@ -124,10 +124,10 @@ export function Testimonials() {
         {/* ── Trust strip ──────────────────────────────────────────────── */}
         <div className="mt-16 border-t border-cream-border pt-12">
           <p className="mb-8 text-center text-xs font-semibold uppercase tracking-[0.25em] text-muted/50">
-            Trusted by brands across
+            Brands we've worked with span
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-4">
-            {["Fashion", "Technology", "Wellness", "Beauty", "Lifestyle", "Finance"].map(
+            {["Fashion", "Beauty", "Consumer Audio", "Wellness", "Homewares", "Nutrition"].map(
               (sector) => (
                 <span
                   key={sector}

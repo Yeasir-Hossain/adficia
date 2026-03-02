@@ -24,8 +24,8 @@ export const metadata: Metadata = {
     template: "%s | Adficia",
   },
   description:
-    "Adficia connects premium brands with the right creators. Strategic influencer partnerships built for real results.",
-  keywords: ["influencer marketing", "creator economy", "brand partnerships", "influencer agency"],
+    "Adficia engineers influence for brands that refuse to be background noise. Precision-matched creators, measurable outcomes, and cultural resonance that compounds.",
+  keywords: ["influencer marketing", "creator economy", "brand partnerships", "influencer agency UK", "influencer marketing agency London"],
   openGraph: {
     type: "website",
     locale: "en_US",

@@ -90,8 +90,9 @@ export function Contact() {
               </h2>
               <div className="mb-8 h-px w-14 bg-gold" />
               <p className="max-w-[38ch] leading-relaxed text-cream/60">
-                Tell us about your brand and campaign goals. We'll come back to
-                you within 24 hours with initial thoughts.
+                Tell us about your brand and what you're trying to achieve.
+                We'll come back within 24 hours — not with a proposal, but with
+                a genuine point of view.
               </p>
             </div>
 

@@ -3,18 +3,18 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 const PILLARS = [
   {
     number: "01",
-    title: "Community First",
-    body: "We match brands with creators whose audiences genuinely care — not just scroll past.",
+    title: "Audience Intelligence",
+    body: "We study the audience before the creator. Who trusts them, why they engage, and whether that trust translates to your category — before a single brief is written.",
   },
   {
     number: "02",
-    title: "Brief Before Budget",
-    body: "Every campaign starts with a strategy session. The numbers follow the story, never the other way around.",
+    title: "Strategy Before Spend",
+    body: "Every engagement starts with a strategy session. We define success metrics, narrative direction, and creator criteria before any budget is committed.",
   },
   {
     number: "03",
-    title: "Full-Cycle Management",
-    body: "From creator discovery and briefing through to performance analytics — we own the whole process.",
+    title: "End-to-End Ownership",
+    body: "Creator discovery, briefing, content review, compliance, publishing, and analytics — we own the entire process so your team doesn't have to.",
   },
 ] as const;
 
@@ -47,13 +47,14 @@ export function Strategy() {
             <div className="mb-8 h-px w-16 bg-gold" />
 
             <p className="mb-5 max-w-[44ch] leading-relaxed text-cream/65">
-              In a world obsessed with follower counts, we look deeper. Adficia
-              connects brands with creators whose communities genuinely align —
-              culturally, authentically, and commercially.
+              The influencer industry has a noise problem. Brands pour budget into
+              high-follower accounts and wonder why conversions don't follow.
+              We solve a different problem — not reach, but resonance.
             </p>
             <p className="mb-10 max-w-[44ch] leading-relaxed text-cream/65">
-              We handle the strategy, the talent, and the technology — so you
-              can focus entirely on the results.
+              Adficia pairs brands with creators whose communities are genuinely
+              primed to act — because the alignment was built into the brief,
+              not bolted on afterwards.
             </p>
 
             <a
@@ -71,7 +72,7 @@ export function Strategy() {
             {/* Pull quote */}
             <blockquote className="border-l-2 border-gold py-2 pl-8">
               <p className="mb-4 font-serif text-xl italic leading-relaxed text-cream lg:text-2xl">
-                "We don't look at follower counts. We look at community."
+                "Reach without resonance is just noise with a budget attached."
               </p>
               <footer className="text-xs uppercase tracking-[0.2em] text-gold">
                 — Adficia Philosophy

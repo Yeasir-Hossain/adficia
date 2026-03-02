@@ -32,8 +32,8 @@ export function Hero() {
             <div className="mb-8 h-px w-20 bg-gold" />
 
             <p className="mb-10 max-w-[46ch] text-lg leading-relaxed text-muted">
-              We connect ambitious brands with creators who define culture.
-              Strategy-led, data-backed, built for lasting impact.
+              We engineer influence for brands that refuse to be background noise.
+              Precision-matched creators. Measurable outcomes. Cultural resonance that compounds.
             </p>
 
             {/* CTAs */}
@@ -94,15 +94,15 @@ export function Hero() {
 
             {/* Floating stat — top right */}
             <div className="absolute top-10 -right-4 bg-navy px-5 py-4 text-right shadow-lg">
-              <span className="block font-serif text-2xl font-bold text-gold">2.8M+</span>
+              <span className="block font-serif text-2xl font-bold text-gold">200+</span>
               <span className="block text-[10px] uppercase tracking-[0.18em] text-cream/50 mt-0.5">
-                Avg. Reach
+                Campaigns Delivered
               </span>
             </div>
 
             {/* Floating stat — bottom left */}
             <div className="absolute bottom-12 -left-4 border border-cream-border bg-white px-5 py-4 shadow-sm">
-              <span className="block font-serif text-2xl font-bold text-navy">94%</span>
+              <span className="block font-serif text-2xl font-bold text-navy">96%</span>
               <span className="block text-[10px] uppercase tracking-[0.18em] text-muted mt-0.5">
                 Client Retention
               </span>
@@ -122,10 +122,10 @@ export function Hero() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="grid grid-cols-2 divide-x divide-cream/10 lg:grid-cols-4">
             {[
-              { value: "150+",  label: "Brand Partnerships" },
-              { value: "2.8M+", label: "Avg. Campaign Reach" },
-              { value: "94%",   label: "Client Retention"   },
-              { value: "48h",   label: "Fastest Live"       },
+              { value: "200+",   label: "Campaigns Delivered" },
+              { value: "£5.78", label: "Avg. Return Per £1" },
+              { value: "96%",   label: "Client Retention"   },
+              { value: "72h",   label: "Avg. Time to Live"  },
             ].map(({ value, label }) => (
               <div
                 key={label}

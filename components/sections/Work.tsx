@@ -2,33 +2,33 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 
 const FEATURED = {
   index: "01",
-  category: "Fashion",
-  title: "The Style Reset",
+  category: "Fashion & Accessories",
+  title: "Project Maison North",
   description:
-    "A seasonal collection launch with 12 carefully matched fashion micro-influencers. We focused entirely on community fit over follower size — the result was content that felt editorial, not transactional.",
+    "A British accessories brand re-entering contemporary culture after a decade of silence. We paired them with 9 editorial micro-influencers — no paid media, no discount codes. Creators who genuinely wore the product in contexts that felt earned. Their seasonal drop sold out before the campaign window closed.",
   metrics: [
-    { value: "+145%", label: "Engagement Lift" },
-    { value: "1.8M",  label: "Impressions in 72h" },
-    { value: "12",    label: "Creators Paired" },
+    { value: "+182%", label: "Engagement vs. Benchmark" },
+    { value: "£1.9M", label: "Attributed Revenue"       },
+    { value: "9",     label: "Creators. Zero Waste."    },
   ],
 } as const;
 
 const CASES = [
   {
     index: "02",
-    category: "Technology",
-    title: "The Beta Launch",
+    category: "Beauty",
+    title: "The Clarity Campaign",
     description:
-      "Creator-led unboxing and review series across YouTube and Instagram, positioning a hardware product as a must-have for the next-gen consumer.",
-    metric: { value: "2.4M", label: "Organic Impressions" },
+      "A clean beauty brand with zero influencer history. We built their entire creator roster from scratch — matching on values and audience trust, not vanity metrics. Six weeks in: a community. Eight weeks in: a waitlist.",
+    metric: { value: "3.1M", label: "Organic Impressions" },
   },
   {
     index: "03",
-    category: "Wellness",
-    title: "The Vitality Project",
+    category: "Consumer Audio",
+    title: "Signal Series",
     description:
-      "Eight creators documented authentic long-form wellness journeys over six weeks. Genuine storytelling drove conversion that no ad spend could replicate.",
-    metric: { value: "48h", label: "Complete Sellout" },
+      "A challenger audio brand facing category giants. Our creator-led review strategy positioned them as the considered listener's choice before any mass media spend. Pre-orders hit 340% of forecast.",
+    metric: { value: "340%", label: "Pre-Order Target Hit" },
   },
 ] as const;
 
@@ -51,13 +51,14 @@ export function Work() {
           <div>
             <SectionLabel index="04" label="Our Work" className="mb-6" />
             <h2 className="font-serif text-[clamp(2.4rem,4.2vw,3.8rem)] font-bold leading-[1.05] tracking-tight text-cream">
-              Campaigns That<br />
-              <em className="text-gold">Moved</em> Culture.
+              Campaigns Built<br />
+              to <em className="text-gold">Perform,</em> Not<br />
+              Just Appear.
             </h2>
           </div>
           <p className="max-w-[36ch] text-sm leading-relaxed text-cream/50 sm:text-right lg:pb-2">
-            These aren't just campaigns. They are cultural moments engineered
-            with precision and executed at scale.
+            A selection of engagements where the brief was clear,
+            the creators were right, and the results spoke without explanation.
           </p>
         </div>
 

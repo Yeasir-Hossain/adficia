@@ -27,7 +27,19 @@ const TESTIMONIALS = [
 
 export function Testimonials() {
   return (
-    <section className="relative bg-cream py-28 lg:py-36">
+    <section className="relative bg-cream py-28 lg:py-36 overflow-hidden">
+
+      {/* ── Aurora glow ─────────────────────────────────────────────────── */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div
+          className="absolute rounded-full opacity-[0.12] blur-[120px]"
+          style={{
+            top: "20%", left: "30%",
+            width: "600px", height: "600px",
+            background: "radial-gradient(circle, #2563EB 0%, transparent 70%)",
+          }}
+        />
+      </div>
 
       {/* Watermark */}
       <span
@@ -55,7 +67,7 @@ export function Testimonials() {
         </div>
 
         {/* ── Featured testimonial ─────────────────────────────────────── */}
-        <div className="relative mb-4 border-l-2 border-gold bg-white p-10 lg:p-14">
+        <div className="relative mb-4 border-l-2 border-gold bg-navy-mid/70 p-10 backdrop-blur-sm lg:p-14">
 
           {/* Decorative quote mark */}
           <span
@@ -69,7 +81,7 @@ export function Testimonials() {
 
             {/* Quote */}
             <div className="flex flex-col gap-8">
-              <p className="font-serif text-xl italic leading-relaxed text-navy lg:text-2xl">
+              <p className="font-sans text-xl italic leading-relaxed text-navy lg:text-2xl">
                 "{FEATURED.quote}"
               </p>
               <div className="h-px w-12 bg-gold" />
@@ -99,12 +111,12 @@ export function Testimonials() {
           {TESTIMONIALS.map(({ quote, author, title, company }) => (
             <div
               key={author}
-              className="group relative flex flex-col gap-6 border border-cream-border bg-cream-dark/40 p-8 transition-colors duration-300 hover:border-gold/40 hover:bg-white"
+              className="group relative flex flex-col gap-6 border border-cream-border bg-cream-dark/40 p-8 transition-colors duration-300 hover:border-gold/40 hover:bg-navy-mid"
             >
               {/* Corner accent */}
               <div className="absolute top-5 right-5 h-5 w-5 border-t border-r border-gold/30 transition-colors duration-300 group-hover:border-gold/60" />
 
-              <p className="font-serif text-base italic leading-relaxed text-navy/80 lg:text-lg">
+              <p className="font-sans text-base italic leading-relaxed text-navy/80 lg:text-lg">
                 "{quote}"
               </p>
 

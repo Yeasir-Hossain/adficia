@@ -11,38 +11,41 @@ export default function OgImage() {
         style={{
           width: 1200,
           height: 630,
-          background: "#0F1F3D",
+          background: "#07070F",
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "72px 80px",
           position: "relative",
-          fontFamily: "Georgia, serif",
+          fontFamily: "system-ui, sans-serif",
           overflow: "hidden",
         }}
       >
-        {/* Decorative ring — top right */}
+        {/* Aurora glow — top right */}
         <div
           style={{
             position: "absolute",
-            top: -140,
-            right: -140,
-            width: 520,
-            height: 520,
+            top: -160,
+            right: -160,
+            width: 600,
+            height: 600,
             borderRadius: "50%",
-            border: "1px solid rgba(201,168,76,0.15)",
+            background: "radial-gradient(circle, rgba(124,58,237,0.25) 0%, transparent 70%)",
+            filter: "blur(60px)",
             display: "flex",
           }}
         />
+        {/* Aurora glow — bottom left */}
         <div
           style={{
             position: "absolute",
-            top: -60,
-            right: -60,
-            width: 340,
-            height: 340,
+            bottom: -120,
+            left: -100,
+            width: 400,
+            height: 400,
             borderRadius: "50%",
-            border: "1px solid rgba(201,168,76,0.08)",
+            background: "radial-gradient(circle, rgba(37,99,235,0.18) 0%, transparent 70%)",
+            filter: "blur(50px)",
             display: "flex",
           }}
         />
@@ -53,7 +56,7 @@ export default function OgImage() {
             style={{
               width: 44,
               height: 44,
-              background: "#C9A84C",
+              background: "#7C3AED",
               borderRadius: 4,
               display: "flex",
               alignItems: "center",
@@ -62,10 +65,9 @@ export default function OgImage() {
           >
             <span
               style={{
-                color: "#0F1F3D",
+                color: "#EAE8FF",
                 fontSize: 26,
                 fontWeight: 700,
-                fontStyle: "italic",
               }}
             >
               A
@@ -76,7 +78,7 @@ export default function OgImage() {
               style={{
                 fontSize: 30,
                 fontWeight: 700,
-                color: "#FAF7F2",
+                color: "#EAE8FF",
                 letterSpacing: "-0.5px",
               }}
             >
@@ -86,8 +88,7 @@ export default function OgImage() {
               style={{
                 fontSize: 30,
                 fontWeight: 700,
-                color: "#C9A84C",
-                fontStyle: "italic",
+                color: "#7C3AED",
                 letterSpacing: "-0.5px",
               }}
             >
@@ -98,14 +99,14 @@ export default function OgImage() {
 
         {/* Centre — headline block */}
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
-          <div style={{ width: 56, height: 2, background: "#C9A84C", display: "flex" }} />
+          <div style={{ width: 56, height: 2, background: "#7C3AED", display: "flex" }} />
 
           <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
             <span
               style={{
                 fontSize: 76,
                 fontWeight: 700,
-                color: "#FAF7F2",
+                color: "#EAE8FF",
                 lineHeight: 1.05,
                 letterSpacing: "-2.5px",
               }}
@@ -116,8 +117,7 @@ export default function OgImage() {
               style={{
                 fontSize: 76,
                 fontWeight: 700,
-                color: "#C9A84C",
-                fontStyle: "italic",
+                color: "#7C3AED",
                 lineHeight: 1.05,
                 letterSpacing: "-2.5px",
               }}
@@ -129,7 +129,7 @@ export default function OgImage() {
           <span
             style={{
               fontSize: 24,
-              color: "rgba(250,247,242,0.50)",
+              color: "rgba(234,232,255,0.50)",
               fontFamily: "system-ui, sans-serif",
               fontWeight: 400,
               lineHeight: 1.5,
@@ -142,11 +142,11 @@ export default function OgImage() {
 
         {/* Bottom — URL */}
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <div style={{ width: 32, height: 1, background: "#C9A84C", display: "flex" }} />
+          <div style={{ width: 32, height: 1, background: "#7C3AED", display: "flex" }} />
           <span
             style={{
               fontSize: 15,
-              color: "rgba(201,168,76,0.65)",
+              color: "rgba(124,58,237,0.65)",
               fontFamily: "system-ui, sans-serif",
               letterSpacing: "0.14em",
               textTransform: "uppercase",

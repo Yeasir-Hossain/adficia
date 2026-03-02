@@ -44,7 +44,7 @@ export default function NotFound() {
       </div>
 
       {/* Tagline */}
-      <p className="mt-16 font-serif text-sm italic text-gold/50">
+      <p className="mt-16 font-sans text-sm italic text-gold/50">
         Influence, refined.
       </p>
 

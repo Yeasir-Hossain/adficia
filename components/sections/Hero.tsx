@@ -4,15 +4,25 @@ export function Hero() {
   return (
     <section className="relative flex min-h-screen flex-col overflow-hidden bg-cream">
 
-      {/* Subtle background — radial gold glow top-right */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -top-32 -right-32 h-[600px] w-[600px] rounded-full"
-        style={{
-          background:
-            "radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%)",
-        }}
-      />
+      {/* ── Aurora glows ────────────────────────────────────────────────── */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div
+          className="absolute rounded-full opacity-[0.18] blur-[130px]"
+          style={{
+            top: "-20%", right: "-10%",
+            width: "700px", height: "700px",
+            background: "radial-gradient(circle, #7C3AED 0%, transparent 70%)",
+          }}
+        />
+        <div
+          className="absolute rounded-full opacity-[0.12] blur-[100px]"
+          style={{
+            bottom: "-15%", left: "-10%",
+            width: "500px", height: "500px",
+            background: "radial-gradient(circle, #2563EB 0%, transparent 70%)",
+          }}
+        />
+      </div>
 
       {/* ── Main content ──────────────────────────────────────────────────── */}
       <div className="mx-auto flex w-full max-w-7xl flex-1 items-center px-6 pt-32 pb-16 lg:px-8">
@@ -101,7 +111,7 @@ export function Hero() {
             </div>
 
             {/* Floating stat — bottom left */}
-            <div className="absolute bottom-12 -left-4 border border-cream-border bg-white px-5 py-4 shadow-sm">
+            <div className="absolute bottom-12 -left-4 border border-cream-border bg-navy-mid/80 px-5 py-4 backdrop-blur-sm">
               <span className="block font-serif text-2xl font-bold text-navy">96%</span>
               <span className="block text-[10px] uppercase tracking-[0.18em] text-muted mt-0.5">
                 Client Retention
@@ -118,9 +128,9 @@ export function Hero() {
       </div>
 
       {/* ── Stats bar ─────────────────────────────────────────────────────── */}
-      <div className="bg-navy">
+      <div className="bg-navy-mid">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-2 divide-x divide-cream/10 lg:grid-cols-4">
+          <div className="grid grid-cols-2 divide-x divide-navy/10 lg:grid-cols-4">
             {[
               { value: "200+",   label: "Campaigns Delivered" },
               { value: "£5.78", label: "Avg. Return Per £1" },
@@ -132,7 +142,7 @@ export function Hero() {
                 className="flex flex-col items-center gap-1.5 py-8 px-4 text-center"
               >
                 <span className="font-serif text-3xl font-bold text-gold">{value}</span>
-                <span className="text-[10px] uppercase tracking-[0.18em] text-cream/50">
+                <span className="text-[10px] uppercase tracking-[0.18em] text-navy/50">
                   {label}
                 </span>
               </div>

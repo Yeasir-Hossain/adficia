@@ -34,7 +34,7 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 h-18 border-b transition-all duration-300",
         scrolled
-          ? "bg-cream/95 backdrop-blur-md shadow-sm border-cream-border"
+          ? "bg-cream-dark/80 backdrop-blur-md shadow-sm border-cream-border"
           : "bg-transparent border-transparent"
       )}
     >
@@ -137,7 +137,7 @@ export function Navbar() {
             >
               Get Started
             </a>
-            <p className="mt-6 text-center font-serif italic text-muted/60 text-sm">
+            <p className="mt-6 text-center font-sans italic text-muted/60 text-sm">
               Influence, refined.
             </p>
           </div>

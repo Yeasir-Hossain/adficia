@@ -18,7 +18,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-navy text-cream">
+    <footer className="bg-navy-mid text-navy">
       <div className="gold-divider" />
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -28,7 +28,7 @@ export function Footer() {
           {/* Brand */}
           <div className="flex flex-col gap-4 sm:col-span-2 lg:col-span-1">
             <Logo variant="light" />
-            <p className="max-w-xs text-sm leading-relaxed text-cream/60">
+            <p className="max-w-xs text-sm leading-relaxed text-navy/60">
               Premium influencer partnerships for brands that refuse to blend in.
             </p>
           </div>
@@ -43,7 +43,7 @@ export function Footer() {
                 <li key={label}>
                   <Link
                     href={href}
-                    className="text-sm text-cream/60 transition-colors hover:text-gold"
+                    className="text-sm text-navy/60 transition-colors hover:text-gold"
                   >
                     {label}
                   </Link>
@@ -57,8 +57,8 @@ export function Footer() {
             <p className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-gold">
               Our Office
             </p>
-            <address className="not-italic flex flex-col gap-1 text-sm text-cream/60 leading-relaxed">
-              <span className="text-cream/80 font-medium">Sopers House</span>
+            <address className="not-italic flex flex-col gap-1 text-sm text-navy/60 leading-relaxed">
+              <span className="text-navy/80 font-medium">Sopers House</span>
               <span>Sopers Rd</span>
               <span>Cuffley</span>
               <span>Herts</span>
@@ -78,7 +78,7 @@ export function Footer() {
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm text-cream/60 transition-colors hover:text-gold"
+                    className="text-sm text-navy/60 transition-colors hover:text-gold"
                   >
                     {label}
                   </a>
@@ -89,9 +89,9 @@ export function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="flex flex-col items-center justify-between gap-4 border-t border-cream/10 py-6 text-xs text-cream/40 sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-4 border-t border-navy/10 py-6 text-xs text-navy/40 sm:flex-row">
           <p>© {year} Adficia. All rights reserved.</p>
-          <p className="font-serif italic text-gold/60">Influence, refined.</p>
+          <p className="font-sans italic text-gold/60">Influence, refined.</p>
         </div>
       </div>
     </footer>

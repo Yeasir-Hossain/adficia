@@ -20,12 +20,32 @@ const PILLARS = [
 
 export function Strategy() {
   return (
-    <section id="strategy" className="relative overflow-hidden bg-navy py-28 lg:py-36">
+    <section id="strategy" className="relative overflow-hidden bg-navy-mid py-28 lg:py-36">
+
+      {/* ── Aurora glows ────────────────────────────────────────────────── */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div
+          className="absolute rounded-full opacity-[0.15] blur-[120px]"
+          style={{
+            top: "10%", right: "-5%",
+            width: "600px", height: "600px",
+            background: "radial-gradient(circle, #0D9488 0%, transparent 70%)",
+          }}
+        />
+        <div
+          className="absolute rounded-full opacity-[0.12] blur-[100px]"
+          style={{
+            bottom: "-10%", left: "-5%",
+            width: "500px", height: "500px",
+            background: "radial-gradient(circle, #2563EB 0%, transparent 70%)",
+          }}
+        />
+      </div>
 
       {/* Watermark section number */}
       <span
         aria-hidden
-        className="pointer-events-none absolute -right-8 top-1/2 -translate-y-1/2 select-none font-serif text-[20rem] font-black leading-none text-cream/[0.025]"
+        className="pointer-events-none absolute -right-8 top-1/2 -translate-y-1/2 select-none font-serif text-[20rem] font-black leading-none text-navy/[0.04]"
       >
         02
       </span>
@@ -37,7 +57,7 @@ export function Strategy() {
           <div className="flex flex-col justify-center">
             <SectionLabel index="02" label="The Strategy" className="mb-8" />
 
-            <h2 className="mb-8 font-serif text-[clamp(2.4rem,4.2vw,3.8rem)] font-bold leading-[1.05] tracking-tight text-cream">
+            <h2 className="mb-8 font-serif text-[clamp(2.4rem,4.2vw,3.8rem)] font-bold leading-[1.05] tracking-tight text-navy">
               We Don't Find<br />
               Influencers. We{" "}
               <em className="text-gold">Architect</em><br />
@@ -46,12 +66,12 @@ export function Strategy() {
 
             <div className="mb-8 h-px w-16 bg-gold" />
 
-            <p className="mb-5 max-w-[44ch] leading-relaxed text-cream/65">
+            <p className="mb-5 max-w-[44ch] leading-relaxed text-navy/60">
               The influencer industry has a noise problem. Brands pour budget into
               high-follower accounts and wonder why conversions don't follow.
               We solve a different problem — not reach, but resonance.
             </p>
-            <p className="mb-10 max-w-[44ch] leading-relaxed text-cream/65">
+            <p className="mb-10 max-w-[44ch] leading-relaxed text-navy/60">
               Adficia pairs brands with creators whose communities are genuinely
               primed to act — because the alignment was built into the brief,
               not bolted on afterwards.
@@ -71,7 +91,7 @@ export function Strategy() {
 
             {/* Pull quote */}
             <blockquote className="border-l-2 border-gold py-2 pl-8">
-              <p className="mb-4 font-serif text-xl italic leading-relaxed text-cream lg:text-2xl">
+              <p className="mb-4 font-sans text-xl italic leading-relaxed text-navy lg:text-2xl">
                 "Reach without resonance is just noise with a budget attached."
               </p>
               <footer className="text-xs uppercase tracking-[0.2em] text-gold">
@@ -84,16 +104,16 @@ export function Strategy() {
               {PILLARS.map(({ number, title, body }) => (
                 <div
                   key={number}
-                  className="group flex gap-6 border-b border-cream/10 py-6 first:border-t first:border-t-cream/10"
+                  className="group flex gap-6 border-b border-navy/10 py-6 first:border-t first:border-t-navy/10"
                 >
                   <span className="mt-0.5 shrink-0 font-serif text-xs italic text-gold/40 transition-colors group-hover:text-gold/70">
                     {number}
                   </span>
                   <div>
-                    <p className="mb-1.5 text-sm font-semibold tracking-wide text-cream">
+                    <p className="mb-1.5 text-sm font-semibold tracking-wide text-navy">
                       {title}
                     </p>
-                    <p className="text-sm leading-relaxed text-cream/55">{body}</p>
+                    <p className="text-sm leading-relaxed text-navy/55">{body}</p>
                   </div>
                 </div>
               ))}
@@ -101,7 +121,7 @@ export function Strategy() {
 
             {/* Decorative corner accent */}
             <div className="flex items-center gap-4 pt-2">
-              <div className="h-px flex-1 bg-cream/10" />
+              <div className="h-px flex-1 bg-navy/10" />
               <span className="font-serif text-xs italic text-gold/40">
                 Est. 2026
               </span>

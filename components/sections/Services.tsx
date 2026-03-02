@@ -26,7 +26,19 @@ const SERVICES = [
 
 export function Services() {
   return (
-    <section id="services" className="relative bg-cream py-28 lg:py-36">
+    <section id="services" className="relative bg-cream py-28 lg:py-36 overflow-hidden">
+
+      {/* ── Aurora glow ─────────────────────────────────────────────────── */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div
+          className="absolute rounded-full opacity-[0.15] blur-[120px]"
+          style={{
+            top: "-10%", left: "-10%",
+            width: "600px", height: "600px",
+            background: "radial-gradient(circle, #2563EB 0%, transparent 70%)",
+          }}
+        />
+      </div>
 
       {/* Watermark */}
       <span
@@ -104,12 +116,12 @@ export function Services() {
 
         {/* Bottom CTA strip */}
         <div className="mt-16 flex flex-col items-center justify-between gap-6 border-t border-cream-border pt-12 sm:flex-row">
-          <p className="font-serif text-lg italic text-navy/60">
+          <p className="font-sans text-lg italic text-navy/60">
             Not sure where to start? That's exactly what the first call is for.
           </p>
           <a
             href="#contact"
-            className="inline-flex items-center gap-2 bg-navy px-8 py-4 text-sm font-semibold tracking-wide text-cream transition-colors hover:bg-navy-mid"
+            className="inline-flex items-center gap-2 bg-gold px-8 py-4 text-sm font-semibold tracking-wide text-navy transition-colors hover:bg-gold-dark"
           >
             Get a Custom Proposal
             <span aria-hidden>→</span>

@@ -3,19 +3,19 @@
 /* ─── Design Tokens ──────────────────────────────────────────────────────── */
 @theme {
   /* Palette */
-  --color-cream:        #FAF7F2;
-  --color-cream-dark:   #F0EAE0;
-  --color-cream-border: #E2D9CC;
-  --color-navy:         #0F1F3D;
-  --color-navy-mid:     #1A2F55;
-  --color-gold:         #C9A84C;
-  --color-gold-light:   #E8D5A3;
-  --color-gold-dark:    #A08035;
-  --color-charcoal:     #1A1A2E;
-  --color-muted:        #706F6E;
+  --color-cream:        #07070F;
+  --color-cream-dark:   #0D0C1F;
+  --color-cream-border: #2A2350;
+  --color-navy:         #EAE8FF;
+  --color-navy-mid:     #100E2A;
+  --color-gold:         #7C3AED;
+  --color-gold-light:   #A78BFA;
+  --color-gold-dark:    #5B21B6;
+  --color-charcoal:     #EAE8FF;
+  --color-muted:        #7A7888;
 
   /* Typography */
-  --font-serif: var(--font-playfair);
+  --font-serif: var(--font-space);
   --font-sans:  var(--font-inter);
 
   /* Spacing extras */
@@ -27,8 +27,8 @@
 
 /* ─── Base ───────────────────────────────────────────────────────────────── */
 :root {
-  --background: #FAF7F2;
-  --foreground: #1A1A2E;
+  --background: #07070F;
+  --foreground: #EAE8FF;
 }
 
 *, *::before, *::after {
@@ -47,18 +47,23 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Remove synthetic italic from em — em is used purely for accent colour in headlines */
+em {
+  font-style: normal;
+}
+
 /* ─── Utilities ──────────────────────────────────────────────────────────── */
 .font-serif {
-  font-family: var(--font-playfair), Georgia, serif;
+  font-family: var(--font-space), system-ui, sans-serif;
 }
 
-/* Thin gold divider line used across sections */
+/* Thin aurora divider line used across sections */
 .gold-divider {
   height: 1px;
-  background: linear-gradient(to right, transparent, #C9A84C, transparent);
+  background: linear-gradient(to right, transparent, #7C3AED, transparent);
 }
 
-/* Gold underline on headings */
+/* Heading utility */
 .serif-heading {
-  font-family: var(--font-playfair), Georgia, serif;
+  font-family: var(--font-space), system-ui, sans-serif;
 }

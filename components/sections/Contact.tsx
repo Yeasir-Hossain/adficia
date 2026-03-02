@@ -24,7 +24,7 @@ const BUDGETS = [
 ];
 
 const inputBase =
-  "w-full border border-cream/15 bg-white/[0.05] px-4 py-3 text-sm text-cream placeholder:text-cream/25 transition-colors duration-200 focus:border-gold focus:outline-none";
+  "w-full border border-navy/15 bg-white/[0.05] px-4 py-3 text-sm text-navy placeholder:text-navy/25 transition-colors duration-200 focus:border-gold focus:outline-none";
 
 const labelBase =
   "block text-[10px] font-semibold uppercase tracking-[0.2em] text-gold/70 mb-2";
@@ -67,12 +67,24 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="relative overflow-hidden bg-navy py-28 lg:py-36">
+    <section id="contact" className="relative overflow-hidden bg-navy-mid py-28 lg:py-36">
+
+      {/* ── Aurora glow ─────────────────────────────────────────────────── */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div
+          className="absolute rounded-full opacity-[0.20] blur-[130px]"
+          style={{
+            top: "-20%", right: "-10%",
+            width: "700px", height: "700px",
+            background: "radial-gradient(circle, #7C3AED 0%, transparent 70%)",
+          }}
+        />
+      </div>
 
       {/* Watermark */}
       <span
         aria-hidden
-        className="pointer-events-none absolute -right-4 top-1/2 -translate-y-1/2 select-none font-serif text-[20rem] font-black leading-none text-cream/[0.025]"
+        className="pointer-events-none absolute -right-4 top-1/2 -translate-y-1/2 select-none font-serif text-[20rem] font-black leading-none text-navy/[0.04]"
       >
         06
       </span>
@@ -84,12 +96,12 @@ export function Contact() {
           <div className="flex flex-col justify-between gap-12">
             <div>
               <SectionLabel index="06" label="Get In Touch" className="mb-8" />
-              <h2 className="mb-6 font-serif text-[clamp(2.4rem,4vw,3.5rem)] font-bold leading-[1.05] tracking-tight text-cream">
+              <h2 className="mb-6 font-serif text-[clamp(2.4rem,4vw,3.5rem)] font-bold leading-[1.05] tracking-tight text-navy">
                 Start a<br />
                 <em className="text-gold">Partnership.</em>
               </h2>
               <div className="mb-8 h-px w-14 bg-gold" />
-              <p className="max-w-[38ch] leading-relaxed text-cream/60">
+              <p className="max-w-[38ch] leading-relaxed text-navy/60">
                 Tell us about your brand and what you're trying to achieve.
                 We'll come back within 24 hours — not with a proposal, but with
                 a genuine point of view.
@@ -97,12 +109,12 @@ export function Contact() {
             </div>
 
             {/* Office address */}
-            <div className="border-t border-cream/10 pt-8">
+            <div className="border-t border-navy/10 pt-8">
               <p className="mb-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-gold/60">
                 Our Office
               </p>
-              <address className="not-italic flex flex-col gap-1 text-sm leading-relaxed text-cream/50">
-                <span className="font-medium text-cream/70">Sopers House</span>
+              <address className="not-italic flex flex-col gap-1 text-sm leading-relaxed text-navy/50">
+                <span className="font-medium text-navy/70">Sopers House</span>
                 <span>Sopers Rd, Cuffley</span>
                 <span>Herts, EN6 4RY</span>
               </address>
@@ -118,10 +130,10 @@ export function Contact() {
                   <span className="text-gold text-xl">✓</span>
                 </div>
                 <div>
-                  <p className="font-serif text-2xl font-bold text-cream mb-2">
+                  <p className="font-serif text-2xl font-bold text-navy mb-2">
                     Message received.
                   </p>
-                  <p className="text-sm text-cream/50">
+                  <p className="text-sm text-navy/50">
                     We'll be in touch within 24 hours.
                   </p>
                 </div>
@@ -200,7 +212,7 @@ export function Contact() {
                     >
                       <option value="" disabled>Select a type</option>
                       {CAMPAIGN_TYPES.map((t) => (
-                        <option key={t} value={t} className="bg-navy text-cream">
+                        <option key={t} value={t} className="bg-navy-mid text-navy">
                           {t}
                         </option>
                       ))}
@@ -219,7 +231,7 @@ export function Contact() {
                     >
                       <option value="" disabled>Select a range</option>
                       {BUDGETS.map((b) => (
-                        <option key={b} value={b} className="bg-navy text-cream">
+                        <option key={b} value={b} className="bg-navy-mid text-navy">
                           {b}
                         </option>
                       ))}
@@ -273,7 +285,7 @@ export function Contact() {
                   )}
                 </button>
 
-                <p className="text-center text-[10px] text-cream/25">
+                <p className="text-center text-[10px] text-navy/25">
                   We respond to every enquiry within 24 hours.
                 </p>
 
